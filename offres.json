@@ -1,6 +1,105 @@
 {
- "mis_a_jour": "2026-12-31T13:01:06.702761Z",
+ "mis_a_jour": "2026-12-31T20:32:49.926323Z",
  "offres": [
+  {
+   "id": "linkedin-möbel-pfister-ag-verkaufsberaterin-möbel",
+   "titre": "VerkaufsberaterIn Möbel",
+   "entreprise": "Möbel Pfister AG",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4498492036",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-möbel-pfister-ag-verkaufsberaterin-küchen",
+   "titre": "VerkaufsberaterIn Küchen",
+   "entreprise": "Möbel Pfister AG",
+   "lieu": "Kirchberg",
+   "url": "https://www.linkedin.com/jobs/view/4498478648",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-swatch-sales-planner-operations-coordinator-swiss-market-100",
+   "titre": "Sales Planner & Operations Coordinator Swiss Market 100%",
+   "entreprise": "Swatch",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4505764024",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-mystromer-ag-mitarbeiter-sales-operations-m-w-d-100",
+   "titre": "Mitarbeiter Sales Operations (m/w/d), 100%",
+   "entreprise": "myStromer AG",
+   "lieu": "Köniz",
+   "url": "https://www.linkedin.com/jobs/view/4502553803",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-ökk-verkaufsberater-in-agentur-bern",
+   "titre": "Verkaufsberater*in, Agentur Bern",
+   "entreprise": "ÖKK",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4506523391",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-sabag-ag-responsable-shop-sanitaires-100-h-f-d",
+   "titre": "Responsable Shop Sanitaires 100% (h/f/d)",
+   "entreprise": "SABAG AG",
+   "lieu": "La Chaux-de-Fonds",
+   "url": "https://www.linkedin.com/jobs/view/4497471274",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-coop-verkäufer-in-frischprodukte",
+   "titre": "Verkäufer:in Frischprodukte",
+   "entreprise": "Coop",
+   "lieu": "Biberist",
+   "url": "https://www.linkedin.com/jobs/view/4499851141",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-emmi-group-stellvertretende-ladenleitung-verkauf",
+   "titre": "Stellvertretende Ladenleitung / Verkauf",
+   "entreprise": "Emmi Group",
+   "lieu": "Kappelen",
+   "url": "https://www.linkedin.com/jobs/view/4507031590",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-fenaco-ersatzteilverkäufer-in-landtechnik-w-m-d",
+   "titre": "Ersatzteilverkäufer/in Landtechnik w/m/d",
+   "entreprise": "fenaco",
+   "lieu": "Fraubrunnen",
+   "url": "https://www.linkedin.com/jobs/view/4505820764",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
   {
    "id": "indeed-le-pit-stop-picci-sa-assistant-e-commercial-e-et-administratif-ve-100",
    "titre": "Assistant(e) commercial(e) et administratif(ve) – 100 %",
@@ -20,8 +119,8 @@
    "url": "https://www.linkedin.com/jobs/view/4506709874",
    "source": "linkedin",
    "publie_le": "2026-12-31",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-state-secretariat-for-migration-sem-switzerland-administrator-in-lingua",
@@ -31,8 +130,8 @@
    "url": "https://www.linkedin.com/jobs/view/4506720327",
    "source": "linkedin",
    "publie_le": "2026-12-31",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-rocken-sachbearbeiter-auftragsabwicklung-und-export-m-w-d",
@@ -42,8 +141,19 @@
    "url": "https://www.linkedin.com/jobs/view/4506729237",
    "source": "linkedin",
    "publie_le": "2026-12-31",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-elis-sachbearbeiter-rechnungsstellung-m-w-d-80-100",
+   "titre": "Sachbearbeiter Rechnungsstellung (m/w/d) 80-100 %",
+   "entreprise": "ELIS",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4505753383",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-kanton-bern-med-sekretär-in",
@@ -53,19 +163,8 @@
    "url": "https://www.linkedin.com/jobs/view/4506532104",
    "source": "linkedin",
    "publie_le": "2026-12-30",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-mystromer-ag-mitarbeiter-sales-operations-m-w-d-100",
-   "titre": "Mitarbeiter Sales Operations (m/w/d), 100%",
-   "entreprise": "myStromer AG",
-   "lieu": "Köniz",
-   "url": "https://www.linkedin.com/jobs/view/4502553803",
-   "source": "linkedin",
-   "publie_le": "2026-12-30",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-rocken-sachbearbeiter-import-und-export-m-w-d",
@@ -75,8 +174,30 @@
    "url": "https://www.linkedin.com/jobs/view/4506525517",
    "source": "linkedin",
    "publie_le": "2026-12-30",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-iss-schweiz-ag-sachbearbeiter-in-administration-projektsupport-60-80",
+   "titre": "Sachbearbeiter:in Administration & Projektsupport 60-80%",
+   "entreprise": "ISS Schweiz AG",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4506550427",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-bundesverwaltung-praticante-universitario-a-ses-dfae-stato-maggiore-dpdu",
+   "titre": "Praticante universitario/a, SES-DFAE, Stato maggiore DPDU",
+   "entreprise": "Bundesverwaltung",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4506547451",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-homie-ag-mitarbeiter-in-kundendienst-administration-60-100-de-fr",
@@ -86,19 +207,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505086626",
    "source": "linkedin",
    "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-helsana-sachbearbeiter-fachstelle-unternehmensgeschäft-a-80-100",
-   "titre": "Sachbearbeiter Fachstelle Unternehmensgeschäft (a) 80-100%",
-   "entreprise": "Helsana",
-   "lieu": "Worblaufen",
-   "url": "https://www.linkedin.com/jobs/view/4496489434",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-kanton-bern-staatsanwaltsassistentin-staatsanwaltsassistent-80-100",
@@ -108,17 +218,149 @@
    "url": "https://www.linkedin.com/jobs/view/4505835791",
    "source": "linkedin",
    "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-helsana-sachbearbeiter-fachstelle-unternehmensgeschäft-a-80-100",
+   "titre": "Sachbearbeiter Fachstelle Unternehmensgeschäft (a) 80-100%",
+   "entreprise": "Helsana",
+   "lieu": "Worblaufen",
+   "url": "https://www.linkedin.com/jobs/view/4496489434",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-spitalzentrum-biel-centre-hospitalier-bienne-medizinische-r-praxisassistent-in-mpa-fage-od",
+   "titre": "Medizinische/r Praxisassistent/in MPA, FaGe oder Med. Sekretär/in 80-100%",
+   "entreprise": "Spitalzentrum Biel / Centre hospitalier Bienne",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4505315011",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-spitalzentrum-biel-centre-hospitalier-bienne-assistant-e-médical-e-am-assistent-e-en-soins",
+   "titre": "Assistant-e médical-e (AM), assistent-e en soins et santé communautaire (CFC) ou secrétaire médicale 80-100 %",
+   "entreprise": "Spitalzentrum Biel / Centre hospitalier Bienne",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4507064559",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-etat-de-fribourg-staat-freiburg-secrétaire-de-juge",
+   "titre": "Secrétaire de juge",
+   "entreprise": "Etat de Fribourg - Staat Freiburg",
+   "lieu": "Fribourg",
+   "url": "https://www.linkedin.com/jobs/view/4506701199",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
    "type": "",
    "extrait": ""
   },
   {
-   "id": "linkedin-bundesverwaltung-specialista-communication-center",
-   "titre": "Specialista Communication Center",
-   "entreprise": "Bundesverwaltung",
-   "lieu": "Bern",
-   "url": "https://www.linkedin.com/jobs/view/4505299661",
+   "id": "linkedin-spital-emmental-assistentin-assistenten-leitung-spitalapotheke-a-50",
+   "titre": "Assistentin/Assistenten Leitung Spitalapotheke (a) 50%",
+   "entreprise": "Spital Emmental",
+   "lieu": "Burgdorf",
+   "url": "https://www.linkedin.com/jobs/view/4505813382",
    "source": "linkedin",
    "publie_le": "2026-12-28",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-junker-treuhand-gmbh-sachbearbeiter-in-empfang-50",
+   "titre": "Sachbearbeiter/in Empfang (50%)",
+   "entreprise": "Junker Treuhand GmbH",
+   "lieu": "Messen",
+   "url": "https://www.linkedin.com/jobs/view/4506364695",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-visana-versicherungen-kundenberater-in-allbranchenversicherung-agentur-biel",
+   "titre": "Kundenberater/in Allbranchenversicherung Agentur Biel",
+   "entreprise": "Visana Versicherungen",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4498448822",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-ubs-event-attendant-hourly-paid",
+   "titre": "Event Attendant (hourly paid)",
+   "entreprise": "UBS",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4492103282",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-amag-group-customer-happiness-manager-audi-m-w-d-80-100",
+   "titre": "Customer Happiness Manager Audi (m/w/d) 80-100%",
+   "entreprise": "AMAG Group",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4507070488",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-aebi-schmidt-schweiz-service-disponent-in-aussendiensteinsätze-80-100",
+   "titre": "Service-Disponent:in Aussendiensteinsätze 80-100 %",
+   "entreprise": "Aebi Schmidt Schweiz",
+   "lieu": "Burgdorf",
+   "url": "https://www.linkedin.com/jobs/view/4505076472",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-ecolab-technical-account-manager-industrial-water",
+   "titre": "Technical Account Manager – Industrial Water",
+   "entreprise": "Ecolab",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4491592775",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-coop-detailhandelsassistent-in-eba-murten-löwenberg",
+   "titre": "Detailhandelsassistent:in EBA Murten Löwenberg",
+   "entreprise": "Coop",
+   "lieu": "Murten",
+   "url": "https://www.linkedin.com/jobs/view/4447424083",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-coop-detailhandelsassistent-in-eba",
+   "titre": "Detailhandelsassistent:in EBA",
+   "entreprise": "Coop",
+   "lieu": "Murten",
+   "url": "https://www.linkedin.com/jobs/view/4447405969",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
    "type": "",
    "extrait": ""
   },
@@ -156,17 +398,6 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-amag-group-customer-happiness-manager-audi-m-w-d-80-100",
-   "titre": "Customer Happiness Manager Audi (m/w/d) 80-100%",
-   "entreprise": "AMAG Group",
-   "lieu": "Bern",
-   "url": "https://www.linkedin.com/jobs/view/4507070488",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
    "id": "linkedin-berner-kantonalbank-ag-kundenberaterin-kundenberater-basis-privatkunden-a",
    "titre": "Kundenberaterin / Kundenberater Basis Privatkunden (a)",
    "entreprise": "Berner Kantonalbank AG",
@@ -185,39 +416,6 @@
    "url": "https://www.linkedin.com/jobs/view/4505083301",
    "source": "linkedin",
    "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-aebi-schmidt-schweiz-service-disponent-in-aussendiensteinsätze-80-100",
-   "titre": "Service-Disponent:in Aussendiensteinsätze 80-100 %",
-   "entreprise": "Aebi Schmidt Schweiz",
-   "lieu": "Burgdorf",
-   "url": "https://www.linkedin.com/jobs/view/4505076472",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-die-mobiliar-collaborateur-du-support-vente-f-h-d-à-l-agence-générale-de-bienne",
-   "titre": "Collaborateur du Support vente (f/h/d) à l'agence générale de Bienne",
-   "entreprise": "die Mobiliar",
-   "lieu": "Biel",
-   "url": "https://www.linkedin.com/jobs/view/4504798527",
-   "source": "linkedin",
-   "publie_le": "2026-12-28",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-die-mobiliar-mitarbeiter-verkaufssupport-w-m-d-generalagentur-biel",
-   "titre": "Mitarbeiter Verkaufssupport (w/m/d) Generalagentur Biel",
-   "entreprise": "die Mobiliar",
-   "lieu": "Biel",
-   "url": "https://www.linkedin.com/jobs/view/4505001459",
-   "source": "linkedin",
-   "publie_le": "2026-12-28",
    "type": "",
    "extrait": ""
   },
@@ -266,17 +464,6 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-sabag-ag-responsable-shop-sanitaires-100-h-f-d",
-   "titre": "Responsable Shop Sanitaires 100% (h/f/d)",
-   "entreprise": "SABAG AG",
-   "lieu": "La Chaux-de-Fonds",
-   "url": "https://www.linkedin.com/jobs/view/4497471274",
-   "source": "linkedin",
-   "publie_le": "2026-12-30",
-   "type": "",
-   "extrait": ""
-  },
-  {
    "id": "linkedin-emil-frey-gruppe-schweiz-detailhandelsfachmann",
    "titre": "Detailhandelsfachmann",
    "entreprise": "Emil Frey Gruppe Schweiz",
@@ -310,17 +497,6 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-aon-gestionnaire-invalidité-100",
-   "titre": "Gestionnaire invalidité (100%)",
-   "entreprise": "Aon",
-   "lieu": "Neuchâtel",
-   "url": "https://www.linkedin.com/jobs/view/4483773692",
-   "source": "linkedin",
-   "publie_le": "2026-12-30",
-   "type": "",
-   "extrait": ""
-  },
-  {
    "id": "linkedin-coop-gestionnaire-du-commerce-de-détail-cfc-conception-et-réalisation-d-expériences-d-acha",
    "titre": "Gestionnaire du commerce de détail CFC «Conception et réalisation d'expériences d'achat»",
    "entreprise": "Coop",
@@ -332,6 +508,28 @@
    "extrait": ""
   },
   {
+   "id": "linkedin-coop-gestionnaire-en-restauration-de-système-cfc",
+   "titre": "Gestionnaire en restauration de système CFC",
+   "entreprise": "Coop",
+   "lieu": "Neuchâtel",
+   "url": "https://www.linkedin.com/jobs/view/4447415778",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-aon-gestionnaire-invalidité-100",
+   "titre": "Gestionnaire invalidité (100%)",
+   "entreprise": "Aon",
+   "lieu": "Neuchâtel",
+   "url": "https://www.linkedin.com/jobs/view/4483773692",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
    "id": "linkedin-aon-gestionnaire-en-prévoyance-professionnelle-100",
    "titre": "Gestionnaire en prévoyance professionnelle (100%)",
    "entreprise": "Aon",
@@ -339,17 +537,6 @@
    "url": "https://www.linkedin.com/jobs/view/4483780191",
    "source": "linkedin",
    "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-ubs-2027-bem-formation-bancaire-initiale-post-maturité-ne-septembre",
-   "titre": "2027 BEM – formation bancaire initiale post-maturité - NE - Septembre",
-   "entreprise": "UBS",
-   "lieu": "Neuchâtel",
-   "url": "https://www.linkedin.com/jobs/view/4447730047",
-   "source": "linkedin",
-   "publie_le": "2026-12-28",
    "type": "",
    "extrait": ""
   },
@@ -391,44 +578,77 @@
    "titre": "Greffier-ière de 1ère instance",
    "entreprise": "Etat de Fribourg - Staat Freiburg",
    "lieu": "Romont",
-   "url": "https://www.linkedin.com/jobs/view/4506700215",
+   "url": "nan",
    "source": "linkedin",
    "publie_le": "2026-12-31",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
   },
   {
-   "id": "linkedin-jobcourier-ch-gestionnaire-en-ressources-humaines-à-100-h-f-d",
-   "titre": "Gestionnaire en ressources humaines à 100% (H/F/D)",
-   "entreprise": "jobcourier.ch",
-   "lieu": "Payerne",
-   "url": "https://www.linkedin.com/jobs/view/4506580788",
+   "id": "linkedin-promosystems-ag-mitarbeiter-in-expansion",
+   "titre": "Mitarbeiter:in Expansion",
+   "entreprise": "Promosystems AG",
+   "lieu": "Lyss",
+   "url": "nan",
    "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
+   "publie_le": "2026-12-31",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
-   "id": "linkedin-spitalzentrum-biel-centre-hospitalier-bienne-medizinische-r-praxisassistent-in-mpa-fage-od",
-   "titre": "Medizinische/r Praxisassistent/in MPA, FaGe oder Med. Sekretär/in 80-100%",
-   "entreprise": "Spitalzentrum Biel / Centre hospitalier Bienne",
+   "id": "linkedin-michael-page-comptable-fournisseurs-disponible-immédiatement",
+   "titre": "Comptable fournisseurs - disponible immédiatement",
+   "entreprise": "Michael Page",
    "lieu": "Biel",
-   "url": "https://www.linkedin.com/jobs/view/4505315011",
+   "url": "nan",
    "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
+   "publie_le": "2026-12-31",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-elsa-group-case-manager-50",
+   "titre": "Case Manager 50%",
+   "entreprise": "Elsa Group",
+   "lieu": "Estavayer-le-Lac",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-lidl-switzerland-sachbearbeiter-sachbearbeiterin-administration-m-w-d-60",
    "titre": "Sachbearbeiter / Sachbearbeiterin Administration (m/w/d) 60%",
    "entreprise": "Lidl Switzerland",
    "lieu": "Estavayer-le-Lac",
-   "url": "https://www.linkedin.com/jobs/view/4507036770",
+   "url": "nan",
    "source": "linkedin",
    "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-jobcourier-ch-gestionnaire-en-ressources-humaines-à-100-h-f-d",
+   "titre": "Gestionnaire en ressources humaines à 100% (H/F/D)",
+   "entreprise": "jobcourier.ch",
+   "lieu": "Payerne",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-federal-office-of-sport-fospo-fachspezialist-in-studienplanung-und-internationale-mobilitä",
+   "titre": "Fachspezialist/-in Studienplanung und internationale Mobilität",
+   "entreprise": "Federal Office of Sport FOSPO",
+   "lieu": "Magglingen",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-28",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-concordia-kundenberater-in-80-100-in-biel",
@@ -442,59 +662,15 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-spitalzentrum-biel-centre-hospitalier-bienne-assistant-e-médical-e-am-assistent-e-en-soins",
-   "titre": "Assistant-e médical-e (AM), assistent-e en soins et santé communautaire (CFC) ou secrétaire médicale 80-100 %",
-   "entreprise": "Spitalzentrum Biel / Centre hospitalier Bienne",
-   "lieu": "Biel",
-   "url": "https://www.linkedin.com/jobs/view/4507064559",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "",
-   "extrait": ""
-  },
-  {
-   "id": "linkedin-coop-rayonleiter-in-brot-backwaren",
-   "titre": "Rayonleiter:in Brot / Backwaren",
-   "entreprise": "Coop",
-   "lieu": "Murten",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-30",
-   "type": "nan",
-   "extrait": "nan"
-  },
-  {
-   "id": "linkedin-möbel-pfister-ag-vendeur-euse-home-living",
-   "titre": "Vendeur/euse Home & Living",
+   "id": "linkedin-möbel-pfister-ag-vendeur-euse-meubles",
+   "titre": "Vendeur/euse meubles",
    "entreprise": "Möbel Pfister AG",
    "lieu": "Avry",
-   "url": "nan",
+   "url": "https://www.linkedin.com/jobs/view/4495130264",
    "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "nan",
-   "extrait": "nan"
-  },
-  {
-   "id": "linkedin-coop-detailhandelsfachfrau-mann-efz-gestalten-von-einkaufserlebnissen-murten-löwenberg",
-   "titre": "Detailhandelsfachfrau:mann EFZ «Gestalten von Einkaufserlebnissen» Murten Löwenberg",
-   "entreprise": "Coop",
-   "lieu": "Murten",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "nan",
-   "extrait": "nan"
-  },
-  {
-   "id": "linkedin-coop-verkäufer-in-frischprodukte",
-   "titre": "Verkäufer:in Frischprodukte",
-   "entreprise": "Coop",
-   "lieu": "Düdingen",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-29",
-   "type": "nan",
-   "extrait": "nan"
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
   },
   {
    "id": "linkedin-jumbo-conseillère-conseiller-de-vente-garden-f-h-d",
@@ -504,6 +680,39 @@
    "url": "https://www.linkedin.com/jobs/view/4506544170",
    "source": "linkedin",
    "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-swiss-life-vorsorge-und-finanzberatende-w-m-d-im-rahmen-einer-nachfolgeregelung-generalage",
+   "titre": "Vorsorge- und Finanzberatende (w/m/d) – im Rahmen einer Nachfolgeregelung – Generalagentur Biel-Seeland",
+   "entreprise": "Swiss Life",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4408813101",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-swiss-life-vorsorge-und-finanzberatende-w-m-d-spezialisierung-pensionsplanungen-generalage",
+   "titre": "Vorsorge- und Finanzberatende (w/m/d) – Spezialisierung Pensionsplanungen – Generalagentur Biel-Seeland",
+   "entreprise": "Swiss Life",
+   "lieu": "Biel",
+   "url": "https://www.linkedin.com/jobs/view/4408818024",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-möbel-pfister-ag-vendeur-euse-home-living",
+   "titre": "Vendeur/euse Home & Living",
+   "entreprise": "Möbel Pfister AG",
+   "lieu": "Avry",
+   "url": "https://www.linkedin.com/jobs/view/4504993074",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
    "type": "",
    "extrait": ""
   },
@@ -530,48 +739,81 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-emmi-group-stellvertretende-ladenleitung-verkauf",
-   "titre": "Stellvertretende Ladenleitung / Verkauf",
-   "entreprise": "Emmi Group",
-   "lieu": "Kappelen",
-   "url": "https://www.linkedin.com/jobs/view/4507031590",
+   "id": "linkedin-marionnaud-store-manager",
+   "titre": "Store Manager",
+   "entreprise": "MARIONNAUD",
+   "lieu": "Fribourg",
+   "url": "https://www.linkedin.com/jobs/view/4486458379",
    "source": "linkedin",
-   "publie_le": "2026-12-29",
+   "publie_le": "2026-12-30",
    "type": "",
    "extrait": ""
-  },
-  {
-   "id": "linkedin-etat-de-fribourg-staat-freiburg-secrétaire-de-juge",
-   "titre": "Secrétaire de juge",
-   "entreprise": "Etat de Fribourg - Staat Freiburg",
-   "lieu": "Fribourg",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-31",
-   "type": "nan",
-   "extrait": "nan"
-  },
-  {
-   "id": "linkedin-brosy-partners-trading-assistant-f-h",
-   "titre": "Trading Assistant F/H",
-   "entreprise": "Brosy Partners",
-   "lieu": "Fribourg",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-28",
-   "type": "nan",
-   "extrait": "nan"
   },
   {
    "id": "linkedin-yellowshark-ag-operativer-einkäufer-m-w-80-100",
    "titre": "Operativer Einkäufer (m/w) 80-100%",
    "entreprise": "yellowshark® AG",
    "lieu": "Grenchen",
-   "url": "https://www.linkedin.com/jobs/view/4505367338",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-adecco-telematiker-automatiker-elektroinstallateur-als-servicetechniker-a-100",
+   "titre": "Telematiker / Automatiker / Elektroinstallateur als Servicetechniker (a) 100%",
+   "entreprise": "Adecco",
+   "lieu": "Bern",
+   "url": "https://www.linkedin.com/jobs/view/4506580977",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-ubs-2027-bem-formation-bancaire-initiale-post-maturité-ju-septembre",
+   "titre": "2027 BEM – formation bancaire initiale post-maturité - JU - Septembre",
+   "entreprise": "UBS",
+   "lieu": "Delémont",
+   "url": "https://www.linkedin.com/jobs/view/4447711961",
    "source": "linkedin",
    "publie_le": "2026-12-30",
    "type": "",
    "extrait": ""
+  },
+  {
+   "id": "linkedin-swiss-life-conseiller-conseillère-en-prévoyance-et-en-finance-f-h-d-avec-expérience-profes",
+   "titre": "Conseiller/conseillère en prévoyance et en finance (f/h/d) avec expérience professionnelle - Agence générale Canton de Fribourg",
+   "entreprise": "Swiss Life",
+   "lieu": "Fribourg",
+   "url": "https://www.linkedin.com/jobs/view/4408807614",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-coop-rayonleiter-in-brot-backwaren",
+   "titre": "Rayonleiter:in Brot / Backwaren",
+   "entreprise": "Coop",
+   "lieu": "Murten",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "nan",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-coop-detailhandelsfachfrau-mann-efz-gestalten-von-einkaufserlebnissen-murten-löwenberg",
+   "titre": "Detailhandelsfachfrau:mann EFZ «Gestalten von Einkaufserlebnissen» Murten Löwenberg",
+   "entreprise": "Coop",
+   "lieu": "Murten",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "nan",
+   "extrait": "nan"
   },
   {
    "id": "linkedin-university-hospital-basel-adminstrative-mitarbeiterin-adminstrativer-mitarbeiter",
@@ -596,6 +838,28 @@
    "extrait": ""
   },
   {
+   "id": "linkedin-scania-schweiz-ag-delivery-planner-and-administration-m-w-d-100",
+   "titre": "Delivery Planner and Administration (m/w/d), 100%",
+   "entreprise": "Scania Schweiz AG",
+   "lieu": "Murgenthal",
+   "url": "https://www.linkedin.com/jobs/view/4500852199",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-swica-organisation-de-santé-sachbearbeiter-leistungsabrechnung-ambulant",
+   "titre": "Sachbearbeiter Leistungsabrechnung ambulant",
+   "entreprise": "SWICA Organisation de Santé",
+   "lieu": "Basel",
+   "url": "https://www.linkedin.com/jobs/view/4506684994",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": ""
+  },
+  {
    "id": "linkedin-jobcourier-ch-sachbearbeiter-innendienst-m-w-d-100",
    "titre": "Sachbearbeiter Innendienst m/w/d 100%",
    "entreprise": "jobcourier.ch",
@@ -607,13 +871,35 @@
    "extrait": ""
   },
   {
-   "id": "linkedin-university-hospital-basel-stationssekretär-in",
-   "titre": "Stationssekretär/in",
+   "id": "linkedin-university-hospital-basel-administrative-r-mitarbeiter-in-leistungskontrolle",
+   "titre": "Administrative*r Mitarbeiter*in Leistungskontrolle",
    "entreprise": "University Hospital Basel",
    "lieu": "Basel",
-   "url": "https://www.linkedin.com/jobs/view/4506823561",
+   "url": "https://www.linkedin.com/jobs/view/4507064541",
    "source": "linkedin",
-   "publie_le": "2026-12-28",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-jobcourier-ch-sachbearbeiter-rechnungswesen-m-w-d-100",
+   "titre": "Sachbearbeiter Rechnungswesen m/w/d 100%",
+   "entreprise": "jobcourier.ch",
+   "lieu": "Basel",
+   "url": "https://www.linkedin.com/jobs/view/4506584606",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": ""
+  },
+  {
+   "id": "linkedin-state-secretariat-for-migration-sem-switzerland-assistant-e-exploitation",
+   "titre": "Assistant/-e Exploitation",
+   "entreprise": "State Secretariat for Migration SEM, Switzerland",
+   "lieu": "Basel",
+   "url": "https://www.linkedin.com/jobs/view/4504683221",
+   "source": "linkedin",
+   "publie_le": "2026-12-31",
    "type": "",
    "extrait": ""
   },
@@ -627,6 +913,72 @@
    "publie_le": "2026-12-31",
    "type": "",
    "extrait": ""
+  },
+  {
+   "id": "indeed-hejuba-ag-windows-system-engineer-administrator-60-100",
+   "titre": "Windows System Engineer / Administrator (60-100%)",
+   "entreprise": "HEJUBA AG",
+   "lieu": "Basel",
+   "url": "https://hejuba.com/de/jobs/windows-system-engineer-/-administrator-2nd/3rd-level",
+   "source": "indeed",
+   "publie_le": "2026-12-31",
+   "type": "",
+   "extrait": "**ab sofort** ------------- **Du möchtest nicht nur Tickets abarbeiten, sondern Kundenumgebungen aktiv mitgestalten? Dann erwartet dich bei HEJUBA eine vielseitige Rolle zwischen Betrieb, Support, Engineering und Kundenprojekten – mit viel Eigenverantwortung, Homeoffice-Möglichkeiten und echtem Gestaltungsspielraum.** **Deine Rolle bei uns** ======================= HEJUBA ist ein IT-Dienstleister "
+  },
+  {
+   "id": "linkedin-bms-building-materials-suisse-kundenberatung-im-baubedarf-shop-w-m-d-100",
+   "titre": "Kundenberatung im Baubedarf Shop (w/m/d) 100%",
+   "entreprise": "BMS Building Materials Suisse",
+   "lieu": "Langenthal",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-30",
+   "type": "",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-volvo-trucks-kundendienstberater-in-lkw-100",
+   "titre": "Kundendienstberater:in LKW 100 %",
+   "entreprise": "Volvo Trucks",
+   "lieu": "Frenkendorf",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-die-mobiliar-online-kundenberater-w-m-d-generalagentur-basel",
+   "titre": "Online-Kundenberater (w/m/d) Generalagentur Basel",
+   "entreprise": "die Mobiliar",
+   "lieu": "Basel",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-balance-familie-ag-teammitglied-service",
+   "titre": "Teammitglied Service",
+   "entreprise": "Balance Familie AG",
+   "lieu": "Läufelfingen",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": "nan"
+  },
+  {
+   "id": "linkedin-dhl-express-customs-customer-contact-agent-100-m-f-d",
+   "titre": "Customs Customer Contact Agent 100% (m/f/d)",
+   "entreprise": "DHL Express",
+   "lieu": "Basel",
+   "url": "nan",
+   "source": "linkedin",
+   "publie_le": "2026-12-29",
+   "type": "",
+   "extrait": "nan"
   },
   {
    "id": "indeed-livique-mitarbeiter-in-verkauf-administration-und-kundendienst",
@@ -649,17 +1001,6 @@
    "publie_le": "2026-12-29",
    "type": "fulltime",
    "extrait": "In jedem Volvo-Truck steckt das Beste aus zwei Ländern. Qualität, Design und technologischer Fortschritt sind «Made by Sweden». Nützliche Services und beste Qualitätsarbeit für sorgenfreies Fahren über Jahre sind «Made in Switzerland». Darum entscheiden sich Mitarbeiterinnen und Mitarbeiter, die mit Leidenschaft ihrer Arbeit nachgehen, ganz bewusst für uns. Denn Volvo trägt man auch immer ein weni"
-  },
-  {
-   "id": "linkedin-ökk-verkaufsberater-in-agentur-bern",
-   "titre": "Verkaufsberater*in, Agentur Bern",
-   "entreprise": "ÖKK",
-   "lieu": "Bern",
-   "url": "nan",
-   "source": "linkedin",
-   "publie_le": "2026-12-30",
-   "type": "nan",
-   "extrait": "nan"
   },
   {
    "id": "linkedin-jobcourier-ch-operativer-einkäufer-m-w-d-100",
