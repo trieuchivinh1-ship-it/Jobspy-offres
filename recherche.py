@@ -5,7 +5,8 @@ import pandas as pd
 from jobspy import scrape_jobs
 
 TERMES = ["employé de commerce", "assistant administratif", "employé administratif",
-          "secrétaire", "réceptionniste", "service clients", "collaborateur administratif"]
+          "secrétaire", "réceptionniste", "service clients", "collaborateur administratif",
+          "vendeur", "caissier", "collaborateur de vente"]
 LIEUX = ["Biel/Bienne, Switzerland", "Neuchâtel, Switzerland", "La Chaux-de-Fonds, Switzerland",
          "Saint-Imier, Switzerland", "Moutier, Switzerland",
          "Yverdon-les-Bains, Switzerland", "Lausanne, Switzerland"]
