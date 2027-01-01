@@ -5,9 +5,10 @@ import pandas as pd
 from jobspy import scrape_jobs
 
 TERMES = ["employé de commerce", "assistant administratif", "employé administratif",
-          "secrétaire", "réceptionniste", "service clients", "Kaufmann"]
+          "secrétaire", "réceptionniste", "service clients", "collaborateur administratif"]
 LIEUX = ["Biel/Bienne, Switzerland", "Neuchâtel, Switzerland", "La Chaux-de-Fonds, Switzerland",
-         "Saint-Imier, Switzerland", "Moutier, Switzerland"]
+         "Saint-Imier, Switzerland", "Moutier, Switzerland",
+         "Yverdon-les-Bains, Switzerland", "Lausanne, Switzerland"]
 EXCLURE = re.compile(r"apprenti|lehrling|lernende|stagiaire|praktik|stage\b|internship|senior|head of|directeur|director", re.I)
 
 frames = []
