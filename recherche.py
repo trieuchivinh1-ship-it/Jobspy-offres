@@ -10,7 +10,8 @@ TERMES = ["employé de commerce", "assistant administratif", "employé administr
 LIEUX = ["Biel/Bienne, Switzerland", "Neuchâtel, Switzerland", "La Chaux-de-Fonds, Switzerland",
          "Saint-Imier, Switzerland", "Moutier, Switzerland",
          "Yverdon-les-Bains, Switzerland", "Lausanne, Switzerland",
-         "Fribourg, Switzerland", "Bulle, Switzerland", "Bern, Switzerland"]
+         "Fribourg, Switzerland", "Bulle, Switzerland", "Bern, Switzerland",
+         "Delémont, Switzerland", "Tramelan, Switzerland", "Le Locle, Switzerland"]
 EXCLURE = re.compile(r"apprenti|lehrling|lernende|stagiaire|praktik|stage\b|internship|senior|head of|directeur|director", re.I)
 
 frames = []
